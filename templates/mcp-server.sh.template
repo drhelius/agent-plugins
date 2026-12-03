@@ -1,0 +1,16 @@
+#!/bin/sh
+
+for bin in "${{NAME_ENV}}_BIN" \
+    "$(command -v {{NAME_LOWER}})" \
+    "/Applications/{{NAME_UPPER}}.app/Contents/MacOS/{{NAME_LOWER}}" \
+    "$HOME/Applications/{{NAME_UPPER}}.app/Contents/MacOS/{{NAME_LOWER}}" \
+    "$HOME/.local/bin/{{NAME_UPPER}}.app/Contents/MacOS/{{NAME_LOWER}}" \
+    "$HOME/.local/bin/{{NAME_LOWER}}"
+do
+    if [ -f "$bin" ] && [ -x "$bin" ]; then
+        exec "$bin" --mcp-stdio "$@"
+    fi
+done
+
+echo "{{NAME_UPPER}} not found. Install it from https://github.com/drhelius/{{NAME_UPPER}} or set {{NAME_ENV}}_BIN to its executable." >&2
+exit 1

@@ -1,0 +1,19 @@
+{
+  "name": "{{NAME_LOWER}}",
+  "version": "{{VERSION}}",
+  "description": "{{DESCRIPTION}}",
+  "author": {
+    "name": "Nacho Sanchez",
+    "url": "https://github.com/drhelius"
+  },
+  "homepage": "https://github.com/drhelius/{{NAME_UPPER}}",
+  "repository": "https://github.com/drhelius/agent-plugins",
+  "license": "GPL-3.0-or-later",
+  "keywords": ["emulator", "debugger", "mcp"],
+  "mcpServers": {
+    "{{NAME_LOWER}}": {
+      "command": "sh",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/mcp-server.sh"]
+    }
+  }
+}

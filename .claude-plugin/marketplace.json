@@ -1,0 +1,44 @@
+{
+  "name": "drhelius",
+  "owner": {
+    "name": "Nacho Sanchez"
+  },
+  "description": "MCP servers and skills for the Gear emulators",
+  "plugins": [
+    {
+      "name": "gearboy",
+      "source": "./plugins/gearboy",
+      "description": "MCP server and skills for the Gearboy Game Boy / Game Boy Color emulator"
+    },
+    {
+      "name": "gearsystem",
+      "source": "./plugins/gearsystem",
+      "description": "MCP server and skills for the Gearsystem Sega Master System / Game Gear / SG-1000 emulator"
+    },
+    {
+      "name": "gearcoleco",
+      "source": "./plugins/gearcoleco",
+      "description": "MCP server and skills for the Gearcoleco ColecoVision emulator"
+    },
+    {
+      "name": "geargrafx",
+      "source": "./plugins/geargrafx",
+      "description": "MCP server and skills for the Geargrafx TurboGrafx-16 / PC Engine / SuperGrafx / PCE CD-ROM² emulator"
+    },
+    {
+      "name": "gearlynx",
+      "source": "./plugins/gearlynx",
+      "description": "MCP server and skills for the Gearlynx Atari Lynx emulator"
+    },
+    {
+      "name": "geartowns",
+      "source": "./plugins/geartowns",
+      "description": "MCP server and skills for the Geartowns FM Towns emulator"
+    },
+    {
+      "name": "geardox",
+      "source": "./plugins/geardox",
+      "description": "MCP server and skills for the Geardox MS-DOS PC/AT emulator"
+    }
+  ]
+}

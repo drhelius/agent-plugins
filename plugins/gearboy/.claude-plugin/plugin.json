@@ -1,0 +1,19 @@
+{
+  "name": "gearboy",
+  "version": "3.8.23",
+  "description": "MCP server and skills for the Gearboy Game Boy / Game Boy Color emulator",
+  "author": {
+    "name": "Nacho Sanchez",
+    "url": "https://github.com/drhelius"
+  },
+  "homepage": "https://github.com/drhelius/Gearboy",
+  "repository": "https://github.com/drhelius/agent-plugins",
+  "license": "GPL-3.0-or-later",
+  "keywords": ["emulator", "debugger", "mcp"],
+  "mcpServers": {
+    "gearboy": {
+      "command": "sh",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/mcp-server.sh"]
+    }
+  }
+}

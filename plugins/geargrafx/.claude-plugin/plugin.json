@@ -1,0 +1,19 @@
+{
+  "name": "geargrafx",
+  "version": "1.8.10",
+  "description": "MCP server and skills for the Geargrafx TurboGrafx-16 / PC Engine / SuperGrafx / PCE CD-ROM² emulator",
+  "author": {
+    "name": "Nacho Sanchez",
+    "url": "https://github.com/drhelius"
+  },
+  "homepage": "https://github.com/drhelius/Geargrafx",
+  "repository": "https://github.com/drhelius/agent-plugins",
+  "license": "GPL-3.0-or-later",
+  "keywords": ["emulator", "debugger", "mcp"],
+  "mcpServers": {
+    "geargrafx": {
+      "command": "sh",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/mcp-server.sh"]
+    }
+  }
+}

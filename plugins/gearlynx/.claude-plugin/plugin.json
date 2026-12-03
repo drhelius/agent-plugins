@@ -1,0 +1,19 @@
+{
+  "name": "gearlynx",
+  "version": "1.2.41",
+  "description": "MCP server and skills for the Gearlynx Atari Lynx emulator",
+  "author": {
+    "name": "Nacho Sanchez",
+    "url": "https://github.com/drhelius"
+  },
+  "homepage": "https://github.com/drhelius/Gearlynx",
+  "repository": "https://github.com/drhelius/agent-plugins",
+  "license": "GPL-3.0-or-later",
+  "keywords": ["emulator", "debugger", "mcp"],
+  "mcpServers": {
+    "gearlynx": {
+      "command": "sh",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/mcp-server.sh"]
+    }
+  }
+}

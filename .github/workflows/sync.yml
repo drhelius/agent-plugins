@@ -1,0 +1,40 @@
+name: Sync Plugins
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 0 * * 0'
+
+jobs:
+  sync:
+    name: Sync Plugins
+    runs-on: ubuntu-latest
+    if: github.repository_owner == 'drhelius'
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Sync plugins with the latest releases
+        run: scripts/sync.sh
+        env:
+          GH_TOKEN: ${{ github.token }}
+
+      - name: Commit and push
+        run: |
+          git add plugins
+          if git diff --cached --quiet; then
+            echo "Plugins are up to date"
+            exit 0
+          fi
+          MESSAGE=""
+          for PLUGIN in $(git diff --cached --name-only plugins | cut -d/ -f2 | sort -u); do
+            VERSION=$(jq -r .version "plugins/$PLUGIN/plugin.json")
+            MESSAGE="${MESSAGE:+$MESSAGE, }${PLUGIN^} to $VERSION"
+          done
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update $MESSAGE"
+          git push

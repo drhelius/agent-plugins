@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "geartowns",
+  "version": "1.0.12",
+  "description": "MCP server and skills for the Geartowns FM Towns emulator",
+  "author": {
+    "name": "Nacho Sanchez",
+    "url": "https://github.com/drhelius"
+  },
+  "homepage": "https://github.com/drhelius/Geartowns",
+  "repository": "https://github.com/drhelius/agent-plugins",
+  "license": "GPL-3.0-or-later",
+  "keywords": ["emulator", "debugger", "mcp"]
+}
