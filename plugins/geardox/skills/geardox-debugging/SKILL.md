@@ -46,8 +46,7 @@ bash scripts/install.sh
 
 The script prints the path of an existing Geardox (the `GEARDOX_BIN` environment variable first, then `geardox` on `PATH`). Otherwise it installs the latest release: via Homebrew on macOS, or from the PPA or the GitHub release on Linux. You can set `INSTALL_DIR` to control where a downloaded binary goes (default: `~/.local/bin`).
 
-You can also get a desktop build from the [downloads](../../README.md#downloads) or
-[build it from source](../../README.md#build-instructions). Set `GEARDOX_BIN` to the executable's full path.
+You can also get a desktop build from the [downloads](../../README.md#downloads) or [build it from source](../../README.md#build-instructions). Set `GEARDOX_BIN` to the executable's full path.
 
 ### Connecting as MCP Server
 
@@ -225,7 +224,7 @@ Tracing is essential for understanding timing-sensitive code, interrupt handlers
 
 - `get_cdrom_status` — ATAPI CD-ROM drive: tray, disc, ready or spinning up, last packet, sense, audio status and volumes, CD-DA playback (`audio`) and the `.m3u` `playlist`
 - `list_cdrom_tracks` — the disc TOC: track types, start and end MSF, LBA, length
-- `read_cdrom_sector` — read one sector of the image by `lba` (`mode`: `user` 2048 bytes or `raw` 2352 bytes). Does not move the drive head. `cdrom_tray` (`eject`, `close`, `insert`) changes discs as the user would
+- `read_cdrom_sector` — read one sector of the image by `lba` (`mode`: `user` 2048 bytes or `raw` 2352 bytes). Does not move the drive head. `cdrom_tray` (`eject`, `close`, `insert` a playlist disc or a folder as a data CD) changes discs as the user would
 - `get_fdc_status` — 82077 floppy controller: DOR, MSR, change line, data rate, phase, command and result bytes, PCN per drive, INT and DRQ
 - `read_floppy_sector` — read a sector by ID (`drive`, `cylinder`, `head`, `sector`); without `sector` it lists the track's sector IDs
 - `get_ide_status` — both IDE channels: task file registers, command, phase, transfer position, per device status, error, geometry and translation; the CD-ROM slot shows its ATAPI command and packet
