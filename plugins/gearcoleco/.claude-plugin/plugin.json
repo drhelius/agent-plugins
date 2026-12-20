@@ -1,6 +1,6 @@
 {
   "name": "gearcoleco",
-  "version": "1.8.2",
+  "version": "1.8.3",
   "description": "MCP server and skills for the Gearcoleco ColecoVision emulator",
   "author": {
     "name": "Nacho Sanchez",

@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "gearlynx",
-  "version": "1.2.41",
+  "version": "1.2.42",
   "description": "MCP server and skills for the Gearlynx Atari Lynx emulator",
   "author": {
     "name": "Nacho Sanchez",

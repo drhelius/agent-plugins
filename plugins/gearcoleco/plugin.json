@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "gearcoleco",
-  "version": "1.8.2",
+  "version": "1.8.3",
   "description": "MCP server and skills for the Gearcoleco ColecoVision emulator",
   "author": {
     "name": "Nacho Sanchez",

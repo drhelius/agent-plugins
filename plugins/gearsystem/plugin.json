@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "gearsystem",
-  "version": "3.9.27",
+  "version": "3.9.28",
   "description": "MCP server and skills for the Gearsystem Sega Master System / Game Gear / SG-1000 emulator",
   "author": {
     "name": "Nacho Sanchez",
