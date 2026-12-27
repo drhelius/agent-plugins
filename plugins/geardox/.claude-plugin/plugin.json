@@ -1,6 +1,6 @@
 {
   "name": "geardox",
-  "version": "0.0.9",
+  "version": "1.0.0",
   "description": "MCP server and skills for the Geardox MS-DOS PC/AT emulator",
   "author": {
     "name": "Nacho Sanchez",
